@@ -1,7 +1,7 @@
 ## Slide 
 * https://github.com/up1/course-solution-architecture-2023
 
-## Miro board (pass=xitgmLwmp)
+## Miro board
 * https://miro.com/app/board/uXjVMYyFixU=/?share_link_id=498202170115
 
 ## References
